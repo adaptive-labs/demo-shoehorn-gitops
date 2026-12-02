@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: payments
+  labels:
+    shoehorn.dev/team: demo-payments-team
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: checkout
+  labels:
+    shoehorn.dev/team: demo-checkout-team
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: demo-notifications
+  labels:
+    shoehorn.dev/team: demo-messaging-team
