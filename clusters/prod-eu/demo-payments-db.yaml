@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: git@github.com:adaptive-labs/demo-shoehorn-gitops.git
+    repoURL: https://github.com/adaptive-labs/demo-shoehorn-gitops
     targetRevision: HEAD
     path: apps/demo-payments-db/overlays/prod-eu
   destination:
