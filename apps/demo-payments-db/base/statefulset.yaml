@@ -7,7 +7,7 @@ metadata:
     shoehorn.dev/service: demo-payments-db
   annotations:
     shoehorn.dev/type: database
-    shoehorn.dev/entityFile: https://github.com/adaptive-labs/demo-payments-api/blob/main/.shoehorn/demo-payments-db.yml
+    shoehorn.dev/entityFile: https://github.com/adaptive-labs/demo-payments-api/blob/main/shoehorn/demo-payments-db.yaml
 spec:
   serviceName: demo-payments-db
   replicas: 1

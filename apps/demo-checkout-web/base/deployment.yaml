@@ -6,7 +6,7 @@ metadata:
     app.kubernetes.io/name: demo-checkout-web
     shoehorn.dev/service: demo-checkout-web
   annotations:
-    shoehorn.dev/entityFile: https://github.com/adaptive-labs/demo-checkout-web/blob/main/.shoehorn/manifest.yml
+    shoehorn.dev/entityFile: https://github.com/adaptive-labs/demo-checkout-web/blob/main/shoehorn/catalog.yaml
 spec:
   replicas: 2
   selector:
